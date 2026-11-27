@@ -446,7 +446,7 @@
 	  "description": "免费、专业影视搜索引擎，什么视频都可以搜，想看的都有！",
 		"appicon": "sotvla.webp",
 		"downinfo": "<p>免费的影视搜索引擎，非常强大，什么视频都可以搜，需要注册账号，游客只可以看到部分搜索结果。</p><p>网站上的任何广告都不要相信！！！不要相信任何广告！不要相信任何广告！不要相信任何广告！</p>",
-		"downlink": "<p>前往网站：<a href='www.sotvla.com' target='_blank'>搜TV啦</a></p>",
+		"downlink": "<p>前往网站：<a href='https://www.sotvla.com' target='_blank'>搜TV啦</a></p>",
 		"datatime": "2026-11-16",
 		"company": "sotvla"
 	},
